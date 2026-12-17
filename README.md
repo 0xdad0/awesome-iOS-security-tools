@@ -131,6 +131,7 @@
 - Hooper
 - [Mara Framework](https://github.com/xtiankisutsa/MARA_Framework)
 - [ipa-extract-info](https://www.npmjs.com/package/ipa-extract-info)
+- [IPA Inspector](https://github.com/IPAFuse/ipa-inspector) - Browser-only reader for an IPA's Info.plist (name, bundle ID, version, minimum iOS) and Mach-O header (FairPlay encryption, architectures). Reads just the ZIP central directory and the head of each entry it needs without uploading the file. Static check only: it does not validate signatures, entitlements or installability.
 - [DyldExtractor](https://github.com/arandomdev/DyldExtractor)
 - [apfs-fuse](https://github.com/sgan81/apfs-fuse)
 - [jtool2](https://newosxbook.com/tools/jtool.html)
